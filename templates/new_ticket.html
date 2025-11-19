@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Crear un nuevo ticket</h2>
+
+<form method="post">
+    <label>Título:</label>
+    <input type="text" name="title" required>
+
+    <label>Descripción:</label>
+    <textarea name="description" required></textarea>
+
+    <button type="submit">Enviar</button>
+</form>
+{% endblock %}

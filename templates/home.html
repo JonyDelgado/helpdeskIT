@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Bienvenido al Helpdesk</h2>
+
+{% if msg %}
+<p style="color: green;">{{ msg }}</p>
+{% endif %}
+
+<p>Usa el menú para crear un ticket.</p>
+{% endblock %}

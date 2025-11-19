@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>Lista de Tickets</title>
+</head>
+<body>
+    <h1>Tickets registrados</h1>
+
+    <ul>
+        {% for t in tickets %}
+        <li>
+            <strong>{{ t[1] }}</strong> - {{ t[2] }}  
+            (ID: {{ t[0] }})
+        </li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Crear nuevo ticket</a>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crear Ticket</title>
+</head>
+<body>
+    <h1>Crear Ticket</h1>
+    <form action="/create" method="post">
+        <label>Título:</label><br>
+        <input type="text" name="title" required><br><br>
+
+        <label>Descripción:</label><br>
+        <textarea name="description" required></textarea><br><br>
+
+        <button type="submit">Crear</button>
+    </form>
+
+    <br>
+    <a href="/tickets">Ver tickets</a>
+</body>
+</html>
